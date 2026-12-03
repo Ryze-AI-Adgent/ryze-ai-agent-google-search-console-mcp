@@ -23,7 +23,7 @@
 
 ## Workflow preview
 
-<!-- RYZE_VIDEO_ATTACHMENT -->
+https://github.com/user-attachments/assets/1e7dca3e-e3f0-4587-9a4c-ccf47ab336a1
 
 <p align="center"><img src="assets/features/skill-and-ryze.gif" width="1280" height="640" alt="Ryze AI - Google Search Console MCP and Claude Skills workflow comparison"></p>
 
