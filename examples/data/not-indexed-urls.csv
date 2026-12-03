@@ -1,0 +1,43 @@
+URL,Reason,Last crawled
+https://www.linenhouse.example/blog/how-to-wash-linen,Not found (404),2026-11-14
+https://www.linenhouse.example/blog/linen-vs-cotton,Not found (404),2026-11-15
+https://www.linenhouse.example/blog/capsule-wardrobe-guide,Not found (404),2026-11-16
+https://www.linenhouse.example/blog/summer-packing-list,Not found (404),2026-11-17
+https://www.linenhouse.example/collections/linen-shirts,Excluded by ‘noindex’ tag,2026-11-19
+https://www.linenhouse.example/cart,Excluded by ‘noindex’ tag,2026-11-02
+https://www.linenhouse.example/account/login,Excluded by ‘noindex’ tag,2026-10-28
+https://www.linenhouse.example/journal/capsule-wardrobe-guide,Crawled - currently not indexed,2026-11-12
+https://www.linenhouse.example/journal/summer-packing-list,Crawled - currently not indexed,2026-11-13
+https://www.linenhouse.example/blog/tag/bedding,Crawled - currently not indexed,2026-10-17
+https://www.linenhouse.example/blog/tag/care,Crawled - currently not indexed,2026-10-14
+https://www.linenhouse.example/blog/tag/cotton,Crawled - currently not indexed,2026-10-16
+https://www.linenhouse.example/blog/tag/dresses,Crawled - currently not indexed,2026-10-17
+https://www.linenhouse.example/blog/tag/gifts,Crawled - currently not indexed,2026-10-15
+https://www.linenhouse.example/blog/tag/guides,Crawled - currently not indexed,2026-10-16
+https://www.linenhouse.example/blog/tag/kitchen,Crawled - currently not indexed,2026-10-17
+https://www.linenhouse.example/blog/tag/packing,Crawled - currently not indexed,2026-10-17
+https://www.linenhouse.example/blog/tag/shirts,Crawled - currently not indexed,2026-10-16
+https://www.linenhouse.example/blog/tag/summer,Crawled - currently not indexed,2026-10-16
+https://www.linenhouse.example/blog/tag/travel,Crawled - currently not indexed,2026-10-16
+https://www.linenhouse.example/blog/tag/wardrobe,Crawled - currently not indexed,2026-10-18
+https://www.linenhouse.example/blog/page/2,Discovered - currently not indexed,N/A
+https://www.linenhouse.example/blog/page/3,Discovered - currently not indexed,N/A
+https://www.linenhouse.example/blog/page/4,Discovered - currently not indexed,N/A
+https://www.linenhouse.example/blog/page/5,Discovered - currently not indexed,N/A
+https://www.linenhouse.example/blog/page/6,Discovered - currently not indexed,N/A
+https://www.linenhouse.example/blog/page/7,Discovered - currently not indexed,N/A
+https://www.linenhouse.example/products/washed-linen-sheets?variant=natural,Duplicate without user-selected canonical,2026-11-07
+https://www.linenhouse.example/products/washed-linen-sheets?variant=grey,Duplicate without user-selected canonical,2026-11-04
+https://www.linenhouse.example/products/washed-linen-sheets?variant=sage,Duplicate without user-selected canonical,2026-11-04
+https://www.linenhouse.example/products/washed-linen-sheets?variant=blush,Duplicate without user-selected canonical,2026-11-05
+https://www.linenhouse.example/?utm_source=newsletter,Alternate page with proper canonical tag,2026-11-02
+https://www.linenhouse.example/collections/bedding?utm_source=newsletter,Alternate page with proper canonical tag,2026-11-03
+https://www.linenhouse.example/products/linen-dress?utm_source=newsletter,Alternate page with proper canonical tag,2026-11-04
+https://www.linenhouse.example/products/linen-curtains?utm_source=newsletter,Alternate page with proper canonical tag,2026-11-07
+https://www.linenhouse.example/products/linen-duvet-cover?utm_source=newsletter,Alternate page with proper canonical tag,2026-11-01
+https://www.linenhouse.example/products/mens-linen-shirt?utm_source=newsletter,Alternate page with proper canonical tag,2026-11-09
+https://www.linenhouse.example/products/linen-napkins?utm_source=newsletter,Alternate page with proper canonical tag,2026-11-06
+https://www.linenhouse.example/blog/how-to-iron-linen?utm_source=newsletter,Alternate page with proper canonical tag,2026-11-06
+http://www.linenhouse.example/,Page with redirect,2026-10-30
+http://www.linenhouse.example/collections/bedding,Page with redirect,2026-10-30
+http://www.linenhouse.example/products/linen-dress,Page with redirect,2026-10-30

@@ -1,0 +1,15 @@
+Google Search Console skills by Ryze AI
+Copyright (c) 2026 Ryze AI. Licensed under the MIT License (see LICENSE).
+
+The skill texts in this repository were written for it. No file was copied from another project.
+Some methods adapt ideas from the open-source skill below. It is named here for attribution,
+with its licence. Its own licence text applies to its own repository.
+
+1. rampstackco/claude-skills, skill "seo-traffic-diagnosis" (MIT License, Copyright (c) 2026 RampStack Co.)
+   https://github.com/rampstackco/claude-skills
+   Adapted in gsc-traffic-drop: diagnosing a traffic change in layers, in order (is it real, where,
+   which pages, technical cause, outside cause), stopping when the evidence is enough, and naming
+   one cause in one sentence with its evidence.
+
+Platform and agent logos in assets/logos and assets/tiles: simple-icons (CC0-1.0), see
+assets/logos/SOURCE.txt. Brand marks remain trademarks of their owners.

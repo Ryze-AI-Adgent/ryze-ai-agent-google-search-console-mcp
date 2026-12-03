@@ -1,0 +1,51 @@
+{
+  "id": "L18",
+  "title": "Search Console URL split",
+  "prompt": "Which URLs share this query?",
+  "left_title": "Skill alone",
+  "right_title": "Skill + Ryze AI",
+  "left_steps": [
+    "Retrieve query-page-28d.csv",
+    "Retrieve queries-28d-vs-prev.csv",
+    "Retrieve pages-28d-vs-prev.csv"
+  ],
+  "right_steps": [
+    "Connect Search Console in Ryze",
+    "Ask for query and page performance"
+  ],
+  "left_note": "One property, search type and set of filters.",
+  "right_note": "Illustrative after setup. Same synthetic data shown.",
+  "right_kind": "documented",
+  "result_title": "Two URLs pass the 20% screen",
+  "rows": [
+    [
+      "Query",
+      "running shoes"
+    ],
+    [
+      "/collections/running",
+      "12 clicks / 100 impr."
+    ],
+    [
+      "/guides/running",
+      "8 clicks / 40 impr."
+    ]
+  ],
+  "evidence": "examples/offline-first-run.md; README.md; connector/README.md",
+  "icon": "logo-sq.png",
+  "left_action": "files",
+  "files": [
+    "query-page-28d.csv",
+    "queries-28d-vs-prev.csv",
+    "pages-28d-vs-prev.csv"
+  ],
+  "left_origin": "Search Console export",
+  "left_target": "Attach query and page CSV",
+  "left_button": "Find URL split candidates",
+  "right_actor": "Ryze AI · Search Console",
+  "right_state": "Property connected in example",
+  "right_button": "Request query and page rows",
+  "right_progress": "Reading clicks and impressions",
+  "right_done": "Two running-shoe pages flagged",
+  "left_transfer_mode": "exports"
+}

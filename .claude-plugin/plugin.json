@@ -1,0 +1,29 @@
+{
+  "name": "google-search-console",
+  "displayName": "Google Search Console Skills by Ryze AI",
+  "version": "1.2.1",
+  "description": "Five Claude skills for Google Search Console. Audit traffic, diagnose click drops, find keyword opportunities, and check indexing. Add the Ryze connector to read live data.",
+  "author": {
+    "name": "Ryze AI",
+    "url": "https://www.get-ryze.ai/?utm_source=github&utm_medium=plugin&utm_campaign=ryze-ai-agent-google-search-console-mcp&utm_content=plugin_author"
+  },
+  "homepage": "https://www.get-ryze.ai/?utm_source=github&utm_medium=plugin&utm_campaign=ryze-ai-agent-google-search-console-mcp&utm_content=plugin_homepage",
+  "repository": "https://github.com/Ryze-AI-Adgent/ryze-ai-agent-google-search-console-mcp",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "keywords": [
+    "google-search-console",
+    "search-console",
+    "google-search-console-mcp",
+    "gsc",
+    "claude-skills",
+    "claude-code",
+    "seo",
+    "seo-audit",
+    "traffic-drop",
+    "keyword-cannibalization",
+    "indexing",
+    "agent-skills",
+    "ryze-ai"
+  ]
+}

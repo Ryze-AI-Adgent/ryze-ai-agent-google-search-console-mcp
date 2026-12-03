@@ -1,0 +1,49 @@
+{
+  "skill": "gsc-cannibalization",
+  "about": "Trigger test. Each prompt runs in a fresh session with this plugin installed (and, for a crowded run, other skills next to it); record which skill fired first. No pass thresholds: write down what happened in each run and the spread between runs.",
+  "runs": 3,
+  "should_trigger": [
+    "Are any of our pages competing for the same Google query?",
+    "Check our Search Console data for keyword cannibalization.",
+    "Two URLs rank for 'washed linen sheets'. Is that a problem?",
+    "Which queries are split between several of our pages in GSC?",
+    "Is our collection page stealing clicks from the product page?"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "Why are our variant pages not indexed?",
+      "similar_because": "duplicates, pages",
+      "right_skill": "gsc-indexing-check"
+    },
+    {
+      "prompt": "Which queries have a low click-through rate?",
+      "similar_because": "queries",
+      "right_skill": "gsc-quick-wins"
+    },
+    {
+      "prompt": "Find duplicate titles across the whole site with a crawl.",
+      "similar_because": "duplicates",
+      "right_skill": "technical SEO skills (technical-seo-claude-skills repository)"
+    }
+  ],
+  "holdout": {
+    "written_by": "the skill builder, without reusing the description's phrases; not yet replaced by a set from a separate session that did not read the description",
+    "description_read": true,
+    "rule": "Keep this set unread while editing the description. Judge a description change on this set; before the next round of edits, have a separate session that did not read the description write a new holdout set.",
+    "prompts": [
+      {
+        "prompt": "keyword cannibalisation check from this looker studio export",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "Google keeps switching between two of our pages for one keyword",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "Merge two blog posts into one article.",
+        "expected": "no_trigger"
+      }
+    ]
+  },
+  "results": []
+}

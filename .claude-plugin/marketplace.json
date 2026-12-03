@@ -1,0 +1,22 @@
+{
+  "name": "google-search-console-mcp",
+  "description": "Google Search Console skills for Claude and live data through the Ryze AI connector.",
+  "owner": {
+    "name": "Ryze AI",
+    "url": "https://www.get-ryze.ai/?utm_source=github&utm_medium=plugin&utm_campaign=ryze-ai-agent-google-search-console-mcp&utm_content=plugin_marketplace_owner"
+  },
+  "plugins": [
+    {
+      "name": "google-search-console",
+      "source": "./",
+      "version": "1.2.1",
+      "description": "Five Claude skills for Google Search Console. Audit traffic, diagnose click drops, find keyword opportunities, and check indexing. Add the Ryze connector to read live data."
+    },
+    {
+      "name": "ryze-connector",
+      "source": "./connector",
+      "version": "1.2.1",
+      "description": "Connect Claude Code to the Ryze AI remote MCP server for Search Console, Google Analytics 4 and ad data."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "skill": "gsc-traffic-drop",
+  "about": "Trigger test. Each prompt runs in a fresh session with this plugin installed (and, for a crowded run, other skills next to it); record which skill fired first. No pass thresholds: write down what happened in each run and the spread between runs.",
+  "runs": 3,
+  "should_trigger": [
+    "Why did my Google clicks drop? Search Console exports attached.",
+    "Organic clicks fell about a quarter since early November in Search Console. Find the cause.",
+    "Which queries lost traffic in GSC this month?",
+    "Clicks in Search Console are down after our blog migration. What happened?",
+    "Impressions held but clicks fell in Search Console. Why?"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "Give me the monthly Search Console report of top queries.",
+      "similar_because": "Search Console, queries",
+      "right_skill": "gsc-audit"
+    },
+    {
+      "prompt": "Sessions fell in GA4 this month. Find the cause.",
+      "similar_because": "traffic drop",
+      "right_skill": "ga4-traffic-drop in google-analytics-mcp"
+    },
+    {
+      "prompt": "Which queries could get more clicks with a better title?",
+      "similar_because": "queries, clicks",
+      "right_skill": "gsc-quick-wins"
+    }
+  ],
+  "holdout": {
+    "written_by": "the skill builder, without reusing the description's phrases; not yet replaced by a set from a separate session that did not read the description",
+    "description_read": true,
+    "rule": "Keep this set unread while editing the description. Judge a description change on this set; before the next round of edits, have a separate session that did not read the description write a new holdout set.",
+    "prompts": [
+      {
+        "prompt": "google traffic tanked after we moved the blog, gsc export attached",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "Our clicks in search console are 20% lower than last month, is it an update?",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "Set up Search Console for a new domain.",
+        "expected": "no_trigger"
+      }
+    ]
+  },
+  "results": []
+}

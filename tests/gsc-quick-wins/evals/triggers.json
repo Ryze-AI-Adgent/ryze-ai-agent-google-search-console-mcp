@@ -1,0 +1,49 @@
+{
+  "skill": "gsc-quick-wins",
+  "about": "Trigger test. Each prompt runs in a fresh session with this plugin installed (and, for a crowded run, other skills next to it); record which skill fired first. No pass thresholds: write down what happened in each run and the spread between runs.",
+  "runs": 3,
+  "should_trigger": [
+    "Which of our Google queries could get more clicks quickly?",
+    "Find low CTR queries in Search Console where we rank on page 1.",
+    "Which titles should I rewrite based on GSC data?",
+    "Show me striking distance keywords from Search Console.",
+    "Queries on positions 8 to 15 with lots of impressions: which ones should we push?"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "Why did our clicks drop this month?",
+      "similar_because": "clicks, Search Console",
+      "right_skill": "gsc-traffic-drop"
+    },
+    {
+      "prompt": "Find keyword ideas with search volume for linen bedding.",
+      "similar_because": "keywords",
+      "right_skill": "SEO skills (seo-skills repository)"
+    },
+    {
+      "prompt": "Two of our pages rank for the same query. Which one should win?",
+      "similar_because": "queries, pages",
+      "right_skill": "gsc-cannibalization"
+    }
+  ],
+  "holdout": {
+    "written_by": "the skill builder, without reusing the description's phrases; not yet replaced by a set from a separate session that did not read the description",
+    "description_read": true,
+    "rule": "Keep this set unread while editing the description. Judge a description change on this set; before the next round of edits, have a separate session that did not read the description write a new holdout set.",
+    "prompts": [
+      {
+        "prompt": "gsc says we're position 5 for linen curtains but almost nobody clicks, why",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "Low hanging fruit in search console please",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "Write a blog post about linen care.",
+        "expected": "no_trigger"
+      }
+    ]
+  },
+  "results": []
+}

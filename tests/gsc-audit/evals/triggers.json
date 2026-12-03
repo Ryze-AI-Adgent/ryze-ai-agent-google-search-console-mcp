@@ -1,0 +1,49 @@
+{
+  "skill": "gsc-audit",
+  "about": "Trigger test. Each prompt runs in a fresh session with this plugin installed (and, for a crowded run, other skills next to it); record which skill fired first. No pass thresholds: write down what happened in each run and the spread between runs.",
+  "runs": 3,
+  "should_trigger": [
+    "Audit our Search Console property. What is wrong, biggest first? Exports attached.",
+    "Can you do a Google Search Console health check for our shop?",
+    "What is wrong with my Google search traffic? Here are my Search Console exports.",
+    "Review our GSC data: clicks, pages, indexing and sitemaps.",
+    "Give me a Search Console audit with fixes ranked by clicks."
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "Why did our Google clicks drop since 5 Nov?",
+      "similar_because": "drop, Search Console",
+      "right_skill": "gsc-traffic-drop"
+    },
+    {
+      "prompt": "Which pages are not indexed and why?",
+      "similar_because": "Search Console, pages",
+      "right_skill": "gsc-indexing-check"
+    },
+    {
+      "prompt": "Audit our GA4 property for tracking problems.",
+      "similar_because": "audit, Google",
+      "right_skill": "ga4-audit in google-analytics-mcp"
+    }
+  ],
+  "holdout": {
+    "written_by": "the skill builder, without reusing the description's phrases; not yet replaced by a set from a separate session that did not read the description",
+    "description_read": true,
+    "rule": "Keep this set unread while editing the description. Judge a description change on this set; before the next round of edits, have a separate session that did not read the description write a new holdout set.",
+    "prompts": [
+      {
+        "prompt": "search console check pls, exports attached, tell me what to fix first",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "How healthy is our site in Google Search according to GSC?",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "Write a meta description for our home page.",
+        "expected": "no_trigger"
+      }
+    ]
+  },
+  "results": []
+}

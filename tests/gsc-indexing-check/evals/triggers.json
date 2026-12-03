@@ -1,0 +1,49 @@
+{
+  "skill": "gsc-indexing-check",
+  "about": "Trigger test. Each prompt runs in a fresh session with this plugin installed (and, for a crowded run, other skills next to it); record which skill fired first. No pass thresholds: write down what happened in each run and the spread between runs.",
+  "runs": 3,
+  "should_trigger": [
+    "Why are some of our pages not indexed? Exports attached.",
+    "What does 'Crawled - currently not indexed' mean for our site?",
+    "Check our Search Console Pages report and sitemaps.",
+    "Our category page disappeared from Google. Is it indexed?",
+    "Search Console says 'Couldn't fetch' for a sitemap. What should I do?"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "Why did our clicks drop since 5 Nov?",
+      "similar_because": "Google search, pages",
+      "right_skill": "gsc-traffic-drop"
+    },
+    {
+      "prompt": "Run a full technical crawl of our site with page speed.",
+      "similar_because": "technical SEO",
+      "right_skill": "technical SEO skills (technical-seo-claude-skills repository)"
+    },
+    {
+      "prompt": "Which pages compete for the same query?",
+      "similar_because": "pages",
+      "right_skill": "gsc-cannibalization"
+    }
+  ],
+  "holdout": {
+    "written_by": "the skill builder, without reusing the description's phrases; not yet replaced by a set from a separate session that did not read the description",
+    "description_read": true,
+    "rule": "Keep this set unread while editing the description. Judge a description change on this set; before the next round of edits, have a separate session that did not read the description write a new holdout set.",
+    "prompts": [
+      {
+        "prompt": "half our pages are 'not indexed' in GSC, is that bad?",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "404 errors in search console after migration, what to fix first",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "Write robots.txt for a new WordPress site.",
+        "expected": "no_trigger"
+      }
+    ]
+  },
+  "results": []
+}

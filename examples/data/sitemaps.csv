@@ -1,0 +1,6 @@
+Sitemap,Type,Submitted,Last read,Status,Discovered pages
+https://www.linenhouse.example/sitemap.xml,Sitemap index,2024-03-02,2026-11-20,Success,23
+https://www.linenhouse.example/sitemap-pages.xml,Sitemap,2024-03-02,2026-11-20,Success,2
+https://www.linenhouse.example/sitemap-products.xml,Sitemap,2024-03-02,2026-11-20,Success,16
+https://www.linenhouse.example/sitemap-blog.xml,Sitemap,2024-03-02,2026-11-20,Success,5
+https://www.linenhouse.example/old-sitemap.xml,Unknown,2023-01-15,N/A,Couldn't fetch,0
